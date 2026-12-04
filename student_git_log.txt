@@ -1,0 +1,12 @@
+commit b199fb211d5cec453852479b7421251bdff48d7b
+Author: saadch18 <saadch200018@gmail.com>
+Date:   Fri Dec 4 18:57:54 2026 +0500
+
+    Add CPS7013 data analytics and visualisation project
+
+ CPS7013_Iowa_Analysis_Outputs.zip          |   Bin 0 -> 4283226 bytes
+ CPS7013_Walmart_Analysis_All_Outputs.ipynb | 28088 +++++++++++++++++++++++++++
+ DEVELOPMENT.md                             |    46 +
+ README.md                                  |    33 +
+ requirements.txt                           |     8 +
+ 5 files changed, 28175 insertions(+)
